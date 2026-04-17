@@ -1,0 +1,5 @@
+{
+  "name": "TermoBrasil - Assistente de Carga Térmica",
+  "description": "Assistente cognitivo para análise preliminar de carga térmica de edificações no Brasil, com simulações comparativas e dashboard analítico.",
+  "requestFramePermissions": []
+}
